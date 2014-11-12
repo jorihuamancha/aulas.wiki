@@ -1,5 +1,9 @@
 Agreguen los bugs que encuentren
 
-*El botón volver a la lista, disecciona la web a la ultima pagina que visitaste
-*Febrero tiene 31 días. CUACK
-*si voy a modificar algo, la propiedad "activo" desde el arranque se ve con tilde.. Aunque lo que vayas a modificar este inactivo(eso es por el data=true que pusimos)
+-El botón volver a la lista, disecciona la web a la ultima pagina que visitaste
+
+-Febrero tiene 31 días. CUACK **[SOLUCIONADO]** 
+
+-si voy a modificar algo, la propiedad "activo" desde el arranque se ve con tilde.. Aunque lo que vayas a modificar este inactivo(eso es por el data=true que pusimos)
+
+-Disponibilidad de aulas muestra días y fechas que ya pasaron! (revisar tema de horas)
