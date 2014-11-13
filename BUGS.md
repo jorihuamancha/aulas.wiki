@@ -1,11 +1,11 @@
 Agreguen los bugs que encuentren
 
--El botón volver a la lista, disecciona la web a la ultima pagina que visitaste
+- El botón volver a la lista, disecciona la web a la ultima pagina que visitaste
 
--Febrero tiene 31 días. CUACK **[SOLUCIONADO en Disponibilidad de Aulas]** 
+- Febrero tiene 31 días. CUACK **[SOLUCIONADO en Disponibilidad de Aulas]** 
 
--si voy a modificar algo, la propiedad "activo" desde el arranque se ve con tilde.. Aunque lo que vayas a modificar este inactivo(eso es por el data=true que pusimos)
+- Si voy a modificar algo, la propiedad "activo" desde el arranque se ve con tilde.. Aunque lo que vayas a modificar este inactivo(eso es por el data=true que pusimos)
 
--Disponibilidad de aulas muestra días y fechas que ya pasaron! (revisar tema de horas)
+- Disponibilidad de aulas muestra días y fechas que ya pasaron! (revisar tema de horas) **[SOLUCIONADO]** 
 
 - No se puede dejar en blanco Actividad/Curso en la bbdd (En realidad si usas un Curso, dejas en blanco la actividad y viceversa) 
