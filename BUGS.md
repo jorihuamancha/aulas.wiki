@@ -9,3 +9,7 @@ Agreguen los bugs que encuentren
 - Disponibilidad de aulas muestra días y fechas que ya pasaron! (revisar tema de horas) **[SOLUCIONADO]** 
 
 - No se puede dejar en blanco Actividad/Curso en la bbdd (En realidad si usas un Curso, dejas en blanco la actividad y viceversa) 
+
+- En disponibilidad de aulas no hay un boton para quitar los filtros
+
+- En disponibilidad de aulas no funciona el filtro de horarios
