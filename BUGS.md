@@ -13,3 +13,5 @@ Agreguen los bugs que encuentren
 - En disponibilidad de aulas no hay un boton para quitar los filtros
 
 - En disponibilidad de aulas no funciona el filtro de horarios
+
+- Problema con el constructor de "Movimiento"
