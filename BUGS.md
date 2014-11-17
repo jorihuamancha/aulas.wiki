@@ -19,3 +19,5 @@ Agreguen los bugs que encuentren
 - En reserva no deberian aparecer minutos que no sean 30 o 00
 
 - En reserva no deberian aparecer horas que no sean las laborables de cresta
+
+- En disponibilidad de Aulas no hay horarios de 17:00  a 17:30
