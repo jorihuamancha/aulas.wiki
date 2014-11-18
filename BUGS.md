@@ -21,3 +21,5 @@ Agreguen los bugs que encuentren
 - En reserva no deberian aparecer horas que no sean las laborables de cresta
 
 - En disponibilidad de Aulas no hay horarios de 17:00  a 17:30
+
+- El calendario muestra una hora mas de las reservadas en disponibilidad hroaria
