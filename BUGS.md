@@ -25,3 +25,5 @@ Agreguen los bugs que encuentren
 - El calendario muestra una hora mas de las reservadas en disponibilidad hroaria
 
 - Las reservas solo deberian poder hacerse para el año actual.
+
+- El cartel no hay reservas para msotrar deberia cambiarse por una tabla limpia. 
