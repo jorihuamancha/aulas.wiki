@@ -14,7 +14,7 @@ Agreguen los bugs que encuentren
 
 - En disponibilidad de aulas no funciona el filtro de horarios
 
-- Problema con el constructor de "Movimiento"
+- Problema con el constructor de "Movimiento"  **[SOLUCIONADO, solo hay que ver un temita con la hora]**
 
 - En reserva no deberian aparecer minutos que no sean 30 o 00
 
