@@ -1,4 +1,4 @@
-## Correcciones de las reservas para testear
+## 12/12 Correcciones de las reservas para testear
 
 * Si elegís un curso deberia inhabilitar actividad y viceversa(HECHO)
 * la fecha y hora de registro debe cargarse automaticamente con la fecha actual (HECHO)
@@ -12,3 +12,14 @@
 ### Falto esto:
 
 En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la capacidad del aula implementar alertas Cuando vayan a instalar el scriipt para el dump, configurarlo
+
+***
+
+## 13/12 Test de Carreras
+
+* Dar de alta carrera [HECHO]
+* Verificar que no permita cargar la misma carrera [HECHO]
+* Eliminar una carrera
+* Modificar una carrera
+* Visualización de carreras
+
