@@ -1,0 +1,25 @@
+# 13/12
+
+-  Ahora para eliminar recurso pide confirmación
+-  Ahora para eliminar aula pide confirmación.
+- Ahora para eliminar curso pide confirmación
+- Ahora para eliminar carrera pide confirmación.
+- Ahora para eliminar Actividad pide confirmación.
+- Ahora para eliminar Alerta pide conficionar.
+- Traducidas except en recursos 
+- Traducidas except en aulas
+- Traducidas except de cursos.
+- Traducidas execpt de carrera.
+- Traducidas except de actividad
+- Traducidas except en alerta
+- Ahora al editar el nombre del aula se verifica que no exista
+- Ahora al editar el nombre del recurso se verifica que no exista
+- Disponibilidad horaria ahora muestra las celdas correctamente
+- Ahora no se puede repetir en curso en las carreras (alta y edición)
+- Ahora no se puede repetir nombre en las carreras (alta y edición)
+- Ahora funciona el volver a la lista desde editar en actividad.
+- Ahora no se puede repetir nombre en actividad d(alta y edición)
+- Ahora funciona el volver a la lista desde editar en carrera.
+- Ahora funciona el volver a la lista desde editar en curso.
+- Ahora no se puede repetir la fecha en las alertas (alta y edición)
+
