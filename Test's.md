@@ -1,4 +1,4 @@
-# correcciones de las reservas para testear
+# Correcciones de las reservas para testear
 
 * Si elegís un curso deberia inhabilitar actividad y viceversa(HECHO)
 * la fecha y hora de registro debe cargarse automaticamente con la fecha actual (HECHO)
