@@ -1,4 +1,5 @@
-## 12/12 Correcciones de las reservas para testear
+## 12/12
+## Correcciones de las reservas para testear
 
 * Si elegís un curso deberia inhabilitar actividad y viceversa(HECHO)
 * la fecha y hora de registro debe cargarse automaticamente con la fecha actual (HECHO)
@@ -15,7 +16,16 @@ En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la ca
 
 ***
 
-## 13/12 Test de Carreras
+## 13/12 
+## Test de Carreras
+
+* Dar de alta carrera [HECHO]
+* Verificar que no permita cargar la misma carrera [HECHO]
+* Eliminar una carrera [HECHO]
+* Modificar una carrera [DA ERROR DE DUPLICADO]
+* Visualización de carreras [HECHO]
+
+## Test de Carreras
 
 * Dar de alta carrera [HECHO]
 * Verificar que no permita cargar la misma carrera [HECHO]
