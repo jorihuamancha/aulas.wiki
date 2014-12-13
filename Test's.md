@@ -65,3 +65,7 @@ En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la ca
 * Eliminar un Alerta [HECHO]
 * Modificar un Alerta [DA ERROR DE DUPLICADO]
 * Visualización de Alerta [HECHO]
+
+## Test de Docente
+
+* Anda bien todo [HECHO]
