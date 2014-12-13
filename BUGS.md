@@ -27,3 +27,8 @@ Agreguen los bugs que encuentren
 - Las reservas solo deberian poder hacerse para el año actual.
 
 - El cartel no hay reservas para msotrar deberia cambiarse por una tabla limpia. 
+
+
+### 13/12
+
+- Hay problemas a la hora de modificar datos, al modificar toma como un dato duplicado y levanta una excepcion de symfony
