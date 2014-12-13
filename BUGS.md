@@ -32,3 +32,5 @@ Agreguen los bugs que encuentren
 ### 13/12
 
 - Hay problemas a la hora de modificar datos, al modificar toma como un dato duplicado y levanta una excepcion de symfony
+
+- Acomodar CSS de alta de Actividad
