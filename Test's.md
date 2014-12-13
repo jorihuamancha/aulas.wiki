@@ -19,7 +19,7 @@ En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la ca
 
 * Dar de alta carrera [HECHO]
 * Verificar que no permita cargar la misma carrera [HECHO]
-* Eliminar una carrera
-* Modificar una carrera
-* Visualización de carreras
+* Eliminar una carrera [HECHO]
+* Modificar una carrera [DA ERROR DE DUPLICADO]
+* Visualización de carreras [HECHO]
 
