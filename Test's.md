@@ -40,3 +40,11 @@ En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la ca
 * Eliminar un Curso [HECHO]
 * Modificar un Curso [DA ERROR DE DUPLICADO]
 * Visualización de Curso [HECHO]
+
+## Test de Recursos
+
+* Dar de alta Recurso [HECHO]
+* Verificar que no permita cargar el mismo Recurso [HECHO]
+* Eliminar un Recurso [HECHO]
+* Modificar un Recurso [DA ERROR DE DUPLICADO]
+* Visualización de Recurso  [HECHO]
