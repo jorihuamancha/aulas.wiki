@@ -56,4 +56,4 @@ En nueva reserva, en DOCENTE tiene que aparecer nombre y apellido! agregar la ca
 * Eliminar un Aula [HECHO]
 * Modificar un Aula [DA ERROR DE DUPLICADO]
 * Visualización de Aula [HECHO]
-* Disponibilidad aula [HECHO]
+* Disponibilidad Aula [HECHO]
