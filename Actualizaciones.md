@@ -23,3 +23,11 @@
 - Ahora funciona el volver a la lista desde editar en curso.
 - Ahora no se puede repetir la fecha en las alertas (alta y edición)
 
+# 14/12
+
+- Ya se puede editar correctamente las alertas
+- Ya se puede editar correctamente las Actividades
+- Ya se puede editar correctamente aulas
+- Ya se puede editar correctamente Carreras
+- Ya se puede editar correctamente Curso
+- Ya se puede editar correctamente Recurso
