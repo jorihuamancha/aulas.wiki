@@ -1,6 +1,6 @@
 Agreguen los bugs que encuentren
 
-- El botón volver a la lista, disecciona la web a la ultima pagina que visitaste
+- El botón volver a la lista, disecciona la web a la ultima pagina que visitaste**[SOLUCIONADO]**
 
 - Febrero tiene 31 días. CUACK **[SOLUCIONADO en Disponibilidad de Aulas]** 
 
@@ -10,27 +10,27 @@ Agreguen los bugs que encuentren
 
 - No se puede dejar en blanco Actividad/Curso en la bbdd (En realidad si usas un Curso, dejas en blanco la actividad y viceversa) 
 
-- En disponibilidad de aulas no hay un boton para quitar los filtros
+- En disponibilidad de aulas no hay un boton para quitar los filtros **[SOLUCIONADO]**
 
-- En disponibilidad de aulas no funciona el filtro de horarios
+- En disponibilidad de aulas no funciona el filtro de horarios **[SOLUCIONADO]**
 
-- Problema con el constructor de "Movimiento"  **[SOLUCIONADO, solo hay que ver un temita con la hora]**
+- Problema con el constructor de "Movimiento"  **[SOLUCIONADO]**
 
-- En reserva no deberian aparecer minutos que no sean 30 o 00
+- En reserva no deberian aparecer minutos que no sean 30 o 00 **[SOLUCIONADO]**
 
-- En reserva no deberian aparecer horas que no sean las laborables de cresta
+- En reserva no deberian aparecer horas que no sean las laborables de cresta **[SOLUCIONADO]**
 
-- En disponibilidad de Aulas no hay horarios de 17:00  a 17:30
+- En disponibilidad de Aulas no hay horarios de 17:00  a 17:30 **[SOLUCIONADO]**
 
-- El calendario muestra una hora mas de las reservadas en disponibilidad hroaria
+- El calendario muestra una hora mas de las reservadas en disponibilidad hroaria **[SOLUCIONADO]**
 
 - Las reservas solo deberian poder hacerse para el año actual.
 
-- El cartel no hay reservas para msotrar deberia cambiarse por una tabla limpia. 
+- El cartel no hay reservas para msotrar deberia cambiarse por una tabla limpia. **[SOLUCIONADO]**
 
 
 ### 13/12
 
-- Hay problemas a la hora de modificar datos, al modificar toma como un dato duplicado y levanta una excepcion de symfony
+- Hay problemas a la hora de modificar datos, al modificar toma como un dato duplicado y levanta una excepcion de symfony **[SOLUCIONADO]**
 
 - Acomodar CSS de alta de Actividad
