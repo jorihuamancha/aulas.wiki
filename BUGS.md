@@ -34,3 +34,8 @@ Agreguen los bugs que encuentren
 - Hay problemas a la hora de modificar datos, al modificar toma como un dato duplicado y levanta una excepcion de symfony **[SOLUCIONADO]**
 
 - Acomodar CSS de alta de Actividad
+
+### 14/12
+
+- No se puede editar una reserva: 
+Neither the property "carrera" nor one of the methods "getCarrera()", "isCarrera()", "hasCarrera()", "__get()" exist and have public access in class "Cresta\AulasBundle\Entity\Reserva".
