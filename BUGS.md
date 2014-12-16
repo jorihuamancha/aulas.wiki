@@ -42,3 +42,9 @@ Neither the property "carrera" nor one of the methods "getCarrera()", "isCarrera
 
 ### 15/12
 - Los EDITAR no andan, si modificas "Carrera" por ejemplo, si dejas tal cual el "nombre" no lo modifica y dice que ya existe... Si cambias el nombre, lo edita perfectamente.
+
+### 16/12
+
+# 15/12
+
+- Observaciones en Carrera, NO DEBE SER OBLIGATORIA!
