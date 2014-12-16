@@ -34,5 +34,5 @@
 
 # 15/12
 
--Fix realizados en los campos secundarios de editar (recursos, aulas, cursos y actividades)
+- Fix realizados en los campos secundarios de editar (recursos, aulas, cursos y actividades)
 
