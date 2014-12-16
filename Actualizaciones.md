@@ -1,7 +1,7 @@
 # 13/12
 
--  Ahora para eliminar recurso pide confirmación
--  Ahora para eliminar aula pide confirmación.
+- Ahora para eliminar recurso pide confirmación
+- Ahora para eliminar aula pide confirmación.
 - Ahora para eliminar curso pide confirmación
 - Ahora para eliminar carrera pide confirmación.
 - Ahora para eliminar Actividad pide confirmación.
@@ -31,3 +31,8 @@
 - Ya se puede editar correctamente Carreras
 - Ya se puede editar correctamente Curso
 - Ya se puede editar correctamente Recurso
+
+# 15/12
+
+-Fix realizados en los campos secundarios de editar (recursos, aulas, cursos y actividades)
+
