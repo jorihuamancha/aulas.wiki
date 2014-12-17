@@ -48,3 +48,7 @@ Neither the property "carrera" nor one of the methods "getCarrera()", "isCarrera
 # 15/12
 
 - Observaciones en Carrera, NO DEBE SER OBLIGATORIA!
+
+# 17/12 
+- Falta revisar patter de los input
+- falta eliminar los recurso-reserva cuando te "eliminan una reserva"
