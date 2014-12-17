@@ -46,3 +46,14 @@
 - Modificadas vista de recursos (sin activo)
 - Docente ahora pide confirmación para eliminar.
 - Docente no puede tener repetido el nombre ahora.
+
+# 17/12
+
+- Ahora para dar de baja una reserva pide confirmación
+- Ahora la reserva no se pueden hacer si hay alertas activas
+- except pulidas
+- Docente nuevamente puede repetir nombre y apellido (?)
+- Ahora cuando se intenta eliminar un docente "ocupado" se envía un mensaje correctamente.
+- Traducidas las except de Docente.
+- Ahora cuando se intenta eliminar un curso "ocupado" se envía un mensaje correctamente.
+- Ahora cuando se intenta eliminar un Actividad "ocupada" se envía un mensaje correctamente.
