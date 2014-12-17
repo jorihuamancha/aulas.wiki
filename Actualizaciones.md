@@ -37,7 +37,7 @@
 - Fix realizados en los campos secundarios de editar (recursos, aulas, cursos y actividades)
 
 
-# 12/12
+# 16/12
 
 - Recurso ya no tiene activo
 - Limpieza del código de reserva – movimiento
