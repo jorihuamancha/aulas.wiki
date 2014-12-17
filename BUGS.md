@@ -52,3 +52,4 @@ Neither the property "carrera" nor one of the methods "getCarrera()", "isCarrera
 # 17/12 
 - Falta revisar patter de los input
 - falta eliminar los recurso-reserva cuando te "eliminan una reserva"
+- revisar el tema de que no se pueden eliminar reservas físicamente, por que impide que se eliminen cursos,actividades,recursos,aulas,docente
