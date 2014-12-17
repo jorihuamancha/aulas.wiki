@@ -36,3 +36,13 @@
 
 - Fix realizados en los campos secundarios de editar (recursos, aulas, cursos y actividades)
 
+
+# 12/12
+
+- Recurso ya no tiene activo
+- Limpieza del código de reserva – movimiento
+- Docente ya no tiene activo
+- Corregidos path de nuevo docente.
+- Modificadas vista de recursos (sin activo)
+- Docente ahora pide confirmación para eliminar.
+- Docente no puede tener repetido el nombre ahora.
