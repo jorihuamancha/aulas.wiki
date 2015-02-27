@@ -12,7 +12,7 @@ Correcciones después de la reunión
 
 -Agregar que se pueda cargar reservas en un rango entre dos fechas con frecuencia única, semanal, cada dos semanas o cada 4 semanas (si se carga justo pisando una alerta debe avisar y seguir cargando el resto de las reservas)
 
--Agregar el nombre, carrera, año y color de la carrera en disponibilidad, además agregamos Plan **[LISTO]**
+-Agregar el nombre, carrera, año y color de la carrera en disponibilidad, además agregamos Plan 
 
 
 -Cambiar nombre de curso por materia **[LISTO]**
