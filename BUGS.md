@@ -1,4 +1,13 @@
 Agreguen los bugs que encuentren
+**27/02**
+
+- En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]**
+
+- 
+
+
+// ------------------------------------------- >Fin< ------------------------------------------- //
+
 
 - El botón volver a la lista, disecciona la web a la ultima pagina que visitaste**[SOLUCIONADO]**
 
