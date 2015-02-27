@@ -11,6 +11,8 @@ Agreguen los bugs que encuentren
 
 - El selector de carrera falla (no carga opción defecto)
 
+- En la creacion de usuario, nombre y apellido son obligatorios
+
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
 
