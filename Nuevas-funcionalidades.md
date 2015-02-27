@@ -4,7 +4,7 @@ FRQ-0010 - El cronograma será impreso por Mariel y será publicado en las carte
 FRQ-0024 - Deben dejarlo correctamente configurado cuando lo pongan en producción. Configurar bien el mail en la instalación.
 
 
-Usar CSS en los forms.
+Usar bootstrap en los forms.
 
 
 Correcciones después de la reunión
