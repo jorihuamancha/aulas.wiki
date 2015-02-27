@@ -11,7 +11,11 @@ Agreguen los bugs que encuentren
 
 - El selector de carrera falla (no carga opción defecto)
 
-- En la creacion de usuario, nombre y apellido son obligatorios
+- En la creación de usuario, nombre y apellido son obligatorios
+
+- En reserva cuando se intenta editar aparece actividad y materia
+
+- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]**
 
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
