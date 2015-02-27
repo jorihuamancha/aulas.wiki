@@ -6,7 +6,7 @@ Agreguen los bugs que encuentren
 - En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
 **[Solucionado]****[Sin Test]**
 
-- En reserva cuando se intenta editar,no aparece la fecha [Solucionado][Sin testear]
+- En reserva cuando se intenta editar,no aparece la fecha **[Solucionado]****[Sin Test]**
 
 - No se pueden crear materias con el mismo nombre [Solucionado, pero tienen que ser de distinta carrera]
 
