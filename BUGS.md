@@ -1,7 +1,7 @@
 Agreguen los bugs que encuentren
 **27/02**
 
-- En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]**
+- En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]****[Sin Test]**
 
 - En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
 
@@ -15,7 +15,7 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se intenta editar aparece actividad y materia
 
-- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml
+- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml**[Solucionado]****[Sin Test]**
 
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
