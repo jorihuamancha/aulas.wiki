@@ -8,7 +8,7 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se intenta editar,no aparece la fecha **[Solucionado]****[Sin Test]**
 
-- No se pueden crear materias con el mismo nombre [Solucionado, pero tienen que ser de distinta carrera]
+- No se pueden crear materias con el mismo nombre **[Solucionado, pero tienen que ser de distinta carrera]**
 
 - El selector de carrera falla (no carga opción defecto)
 
