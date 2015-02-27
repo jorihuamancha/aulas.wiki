@@ -27,7 +27,7 @@ Correcciones después de la reunión
 
 -poner recursos móviles en vez de recursos
 
--agregar a la reserva el usuario que la cargo (sin rehacer la relación para que no haga problemas si se borra el usuario)
+-agregar a la reserva el usuario que la cargo (sin rehacer la relación para que no haga problemas si se borra el usuario)**[LISTO]**
 
 -Agregar en reserva que filtre por materia o actividad
 
