@@ -17,6 +17,8 @@ Agreguen los bugs que encuentren
 
 - Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**
 
+- En reserva los días no están relacionados al mes
+
 
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
