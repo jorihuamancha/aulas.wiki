@@ -19,7 +19,7 @@ Agreguen los bugs que encuentren
 
 - En reserva los días no están relacionados al mes
 
-
+- En listado de reservas se ordena por fechas , pero no por hora
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
 
