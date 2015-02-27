@@ -52,3 +52,5 @@ Correcciones después de la reunión
 -Agregar un día cualquiera y por rango de fechas en disponibilidad de aula
 
 -Agregar el script del dump en un controller y levantar los datos de parameters.yml
+
+-Agregar al listado de aulas recursos fijos.
