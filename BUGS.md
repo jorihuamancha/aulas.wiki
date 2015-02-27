@@ -5,19 +5,19 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
 
-- En reserva cuando se intenta editar,no aparece la fecha
+- En reserva cuando se intenta editar,no aparece la fecha [Solucionado][Sin testear]
 
-- No se pueden crear materias con el mismo nombre
+- No se pueden crear materias con el mismo nombre [Solucionado, pero tienen que ser de distinta carrera]
 
 - El selector de carrera falla (no carga opción defecto)
 
-- En la creación de usuario, nombre y apellido son obligatorios
+- En la creación de usuario, nombre y apellido son obligatorios (no deben ser obligatorios)
 
 - En reserva cuando se intenta editar aparece actividad y materia [Arreglado]
 
 - Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**
 
-- En reserva los días no están relacionados al mes
+- En reserva los días no están relacionados al mes (Ejemplo: 30/2/2015)
 
 - En listado de reservas se ordena por fechas , pero no por hora
 
