@@ -53,4 +53,4 @@ Correcciones después de la reunión
 
 -Agregar el script del dump en un controller y levantar los datos de parameters.yml
 
--Agregar al listado de aulas recursos fijos.
+-Agregar al listado de aulas recursos fijos.**[LISTO]**
