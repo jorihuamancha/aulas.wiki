@@ -47,7 +47,7 @@ Correcciones después de la reunión
 
 -Ordenar el listado de reservas por fecha primero y luego por horarios.
 
--revisar filtro de fechas en reservas
+-revisar filtro de fechas en reservas **[LISTO]**
 
 -Agregar un día cualquiera y por rango de fechas en disponibilidad de aula
 
