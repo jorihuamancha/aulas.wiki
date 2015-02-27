@@ -21,6 +21,8 @@ Agreguen los bugs que encuentren
 
 - En listado de reservas se ordena por fechas , pero no por hora
 
+- En el listado de reserva cuando no hay reservas se visualiza mal 
+
 // ------------------------------------------- >Fin< ------------------------------------------- //
 
 
