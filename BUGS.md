@@ -4,6 +4,7 @@ Agreguen los bugs que encuentren
 - En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]****[Sin Test]**
 
 - En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
+**[Solucionado]****[Sin Test]**
 
 - En reserva cuando se intenta editar,no aparece la fecha [Solucionado][Sin testear]
 
