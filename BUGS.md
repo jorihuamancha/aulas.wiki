@@ -15,7 +15,7 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se intenta editar aparece actividad y materia
 
-- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml**[Solucionado]****[Sin Test]**
+- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**
 
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
