@@ -3,7 +3,13 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]**
 
-- 
+- En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
+
+- En reserva cuando se intenta editar,no aparece la fecha
+
+- No se pueden crear materias con el mismo nombre
+
+- El selector de carrera falla (no carga opción defecto)
 
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
