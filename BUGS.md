@@ -14,7 +14,7 @@ Agreguen los bugs que encuentren
 
 - En la creación de usuario, nombre y apellido son obligatorios (no deben ser obligatorios)
 
-- En reserva cuando se intenta editar aparece actividad y materia [Arreglado]
+- En reserva cuando se intenta editar aparece actividad y materia **[Solucionado]**
 
 - Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**
 
