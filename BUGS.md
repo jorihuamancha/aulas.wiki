@@ -24,7 +24,6 @@ Agreguen los bugs que encuentren
 
 - En el listado de reserva cuando no hay reservas se visualiza mal **[Solucionado]**
 
-- En el filtro de reserva faltaría un botón Cancelar.
 
 // ------------------------------------------- >Fin< ------------------------------------------- //
 
