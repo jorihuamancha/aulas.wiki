@@ -9,7 +9,7 @@ Correcciones después de la reunión
 
 -Agregar que se pueda cargar reservas en un rango entre dos fechas con frecuencia única, semanal, cada dos semanas o cada 4 semanas (si se carga justo pisando una alerta debe avisar y seguir cargando el resto de las reservas)
 
--Agregar el nombre, carrera, año y color de la carrera en disponibilidad, además agregamos Plan [Listo]
+-Agregar el nombre, carrera, año y color de la carrera en disponibilidad, además agregamos Plan **[Listo]**
 
 
 -Cambiar nombre de curso por materia **[LISTO]**
@@ -18,11 +18,11 @@ Correcciones después de la reunión
 
 -Filtrar por semestre en el listado de cursos
 
--Buscar por todos los campos en los materia
+-Buscar por todos los campos en los materia **[Trabajando Nico]**
 
--El aula tiene que tener recursos instalados (un string con todos los recursos que posee el aula.[Listo]
+-El aula tiene que tener recursos instalados (un string con todos los recursos que posee el aula. **[Listo]**
 
--poner recursos móviles en vez de recursos[Listo]
+-poner recursos móviles en vez de recursos **[Listo]**
 
 -agregar a la reserva el usuario que la cargo (sin rehacer la relación para que no haga problemas si se borra el usuario)**[LISTO]**
 
@@ -40,7 +40,7 @@ Correcciones después de la reunión
 
 -cuando se elige una carrera se le debe cargar un color mediante un color picker **[LISTO]**
 
--Se deben cargar materias repetidas[Listo, pero hay que hacer que sean de distinta carrera]
+-Se deben cargar materias repetidas **[Listo, pero hay que hacer que sean de distinta carrera]**
 
 -Ordenar el listado de reservas por fecha primero y luego por horarios.
 
@@ -48,6 +48,6 @@ Correcciones después de la reunión
 
 -Agregar un día cualquiera y por rango de fechas en disponibilidad de aula
 
--Agregar el script del dump en un controller y levantar los datos de parameters.yml [Listo]
+-Agregar el script del dump en un controller y levantar los datos de parameters.yml **[Listo]**
 
 -Agregar al listado de aulas recursos fijos.**[LISTO]**
