@@ -1,14 +1,14 @@
 Agreguen los bugs que encuentren
 **27/02**
 
-- En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]****[Sin Test]**
+- En reserva cuando se desea filtrar por un rango de fechas y en ambos campos se pone el mismo día el sistema falla **[Solucionado]****[TESTEADO]**
 
 - En reserva cuando se intenta editar,se aplican las mismas reglas de excepciones que en crear reserva
 **[Solucionado]****[Sin Test]**
 
 - En reserva cuando se intenta editar,no aparece la fecha **[Solucionado]****[Sin Test]**
 
-- No se pueden crear materias con el mismo nombre **[Solucionado, pero tienen que ser de distinta carrera]**
+- No se pueden crear materias con el mismo nombre **[Solucionado, pero tienen que ser de distinta carrera]**[TESTEADO]
 
 - El selector de carrera falla (no carga opción defecto)
 
@@ -16,7 +16,7 @@ Agreguen los bugs que encuentren
 
 - En reserva cuando se intenta editar aparece actividad y materia **[Solucionado]**
 
-- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**
+- Dump no esta dentro de controller y parámetros no se levantan de parameters.yml **[Solucionado]****[Sin Test]**[TESTEADO, pero debe ir al listado de reservas]
 
 - En reserva los días no están relacionados al mes (Ejemplo: 30/2/2015)
 
@@ -42,7 +42,7 @@ Agreguen los bugs que encuentren
 
 - En disponibilidad de aulas no funciona el filtro de horarios **[SOLUCIONADO]**
 
-- Problema con el constructor de "Movimiento"  **[SOLUCIONADO]**
+- Problema con el constructor de "Movimiento"  **[SOLUCIONADO]**[ANDA BIEN RETESTEAR]
 
 - En reserva no deberian aparecer minutos que no sean 30 o 00 **[SOLUCIONADO]**
 
