@@ -16,7 +16,7 @@ Correcciones después de la reunión
 
 -Agregar facultad, universidad, plan y color **[LISTO]**
 
--Filtrar por semestre en el listado de cursos
+-Filtrar por semestre en el listado de cursos**[LISTO]**
 
 -Buscar por todos los campos en los materia **[Trabajando Nico]**
 
@@ -26,7 +26,7 @@ Correcciones después de la reunión
 
 -agregar a la reserva el usuario que la cargo (sin rehacer la relación para que no haga problemas si se borra el usuario)**[LISTO]**
 
--Agregar en reserva que filtre por materia o actividad.
+-Agregar en reserva que filtre por materia o actividad.**[]**
 
 -Agregar links a siguiente en disponibilidad de aulas
 
