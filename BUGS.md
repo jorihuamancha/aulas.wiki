@@ -13,25 +13,46 @@ Agreguen los bugs que encuentren
 ---El listado debe ordenar las aulas por piso (-1, 0, 1 y 2 en ese orden)
 
 ---(agregar filtrado por rango de fechas o que pueda saltar al dia sig y/o mismo dia semana sig.)
+
 -Reservas
+
 ---Agregar filtrado por actividad/materia (ver solo esas), por usuario y dia siguiente
+
 ---Cambiar el nombre del filtro tarea por "nombre materia o actividad"
+
 ---Agregar el usuario que la realizo (Hecho)
+
 ---Controla que no se cargue en días feriados ni domingos.
+
 ---Cambiar encabezado de columna de fecha reserva por fecha
+
 ---Ordenar el listado por fecha (Hecho) y horario de inicio 
+
 -Alta de reservas
----Permitir el campo aulas vacio (Los usuarios deberan cargar aulas virtuales como bufferes para las reservas sin aulas asignadas. Ejemplo: se carga N aulas "Virtual N" para insertar las reservas sin aula asignada)
+
+---Permitir el campo aulas vacio (Los usuarios deberan cargar aulas virtuales como bufferes para las reservas 
+sin aulas asignadas. Ejemplo: se carga N aulas "Virtual N" para insertar las reservas sin aula asignada)
+
 ---Automatizar el alta en un rango de fechas con una frecuencia de 1, 7 o 14 o por única vez.()
+
 ---Alertar en caso que haya otra reserva del mismo año y carrera, pero permitir la reserva de todas formas
+
 ---Agregar color de carrera (Hecho)
+
 -Recursos
+
 -Carrera: agregar campos Universidad y Facultad.(Hecho)
+
 -Materia: agregar campos Cuatrimestre (1, 2, anual)(Hecho) y Frecuencia (Semanal, Quincenal, Mensual)
+
 ---Listado: agregar filtro cuatrimestre y carrera (Hecho)
+
 -(muy opcional)Levantar los datos de la base de datos.
+
 -Docente: agregar correo electrónico, observaciones y teléfono.
+
 -Actividad: agregar Disertantes (string para agregar los disertantes)
+
 
 **27/02**
 
