@@ -1,6 +1,6 @@
 Agreguen los bugs que encuentren
 **06/03**
--Cambiar curso por materia (Hecho)
+*Cambiar curso por materia (Hecho)
 
 -Cambiar alertas por feriados (Hecho)
 
