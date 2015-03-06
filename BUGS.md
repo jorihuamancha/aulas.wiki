@@ -1,11 +1,17 @@
 Agreguen los bugs que encuentren
 **06/03**
 -Cambiar curso por materia (Hecho)
+
 -Cambiar alertas por feriados (Hecho)
+
 -En aulas agregar campos observaciones y recursos fijos. (Hecho)
+
 -En la disponibilidad de aulas, cambiar ocupado por año, materia, color de la materia y docente 
+
 ---(Opcional cambiar disponibilidad por ocupacion)
+
 ---El listado debe ordenar las aulas por piso (-1, 0, 1 y 2 en ese orden)
+
 ---(agregar filtrado por rango de fechas o que pueda saltar al dia sig y/o mismo dia semana sig.)
 -Reservas
 ---Agregar filtrado por actividad/materia (ver solo esas), por usuario y dia siguiente
