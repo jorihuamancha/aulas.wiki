@@ -3,6 +3,8 @@ Agreguen los bugs que encuentren
 
 **06/03 hasta el 09/03**
 
+-se rompió show de reservas.
+
 - Agregar al docente, al usuario, materia, actividad y el recurso móvil el campo "observaciones".
 
 - El listado de movimientos debe estar ordenado en orden decreciente por fecha y hora. (Opcional)
