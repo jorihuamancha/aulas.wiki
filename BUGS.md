@@ -1,7 +1,7 @@
 
 Agreguen los bugs que encuentren
 
-**06/03**
+**06/03 hasta el 09/03**
 
 - Agregar al docente, al usuario, materia, actividad y el recurso móvil el campo "observaciones".
 
