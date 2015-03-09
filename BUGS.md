@@ -3,7 +3,7 @@ Agreguen los bugs que encuentren
 
 **06/03**
 
-- El docente y el recurso móvil tienen que tener observaciones.
+- Agregar al docente, al usuario, materia, actividad y el recurso móvil el campo "observaciones".
 
 - El listado de movimientos debe estar ordenado en orden decreciente por fecha y hora. (Opcional)
 
