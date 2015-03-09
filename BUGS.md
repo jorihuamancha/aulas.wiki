@@ -3,6 +3,8 @@ Agreguen los bugs que encuentren
 
 **06/03**
 
+- El listado de movimientos debe estar ordenado en orden decreciente por fecha y hora. (Opcional)
+
 - Falta que no cargue los domingos (opcional)
 
 - Falta controlar los recursos.
