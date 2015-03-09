@@ -3,6 +3,10 @@ Agreguen los bugs que encuentren
 
 **06/03**
 
+- Falta que no cargue los domingos (opcional)
+
+- Falta controlar los recursos.
+
 - Cambiar curso por materia (Hecho)
 
 - Cambiar alertas por feriados (Hecho)
