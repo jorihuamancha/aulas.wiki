@@ -3,7 +3,7 @@ Agreguen los bugs que encuentren
 
 **06/03 hasta el 09/03**
 
-- Se rompió show de reservas.
+- Se rompió show de reservas. **[Solucionado]**
 
 - Agregar al docente, al usuario, materia, actividad y el recurso móvil el campo "observaciones".
 
@@ -13,11 +13,11 @@ Agreguen los bugs que encuentren
 
 - Falta controlar los recursos.
 
-- Cambiar curso por materia (Hecho)
+- Cambiar curso por materia **[HECHO]**
 
-- Cambiar alertas por feriados (Hecho)
+- Cambiar alertas por feriados **[HECHO]**
 
-- En aulas agregar campos observaciones y recursos fijos. (Hecho)
+- En aulas agregar campos observaciones y recursos fijos. **[HECHO]**
 
 - En la disponibilidad de aulas, cambiar ocupado por año, materia, color de la materia y docente 
 
@@ -29,11 +29,11 @@ Agreguen los bugs que encuentren
 
 - Reservas
 
-- - -Agregar filtrado por actividad/materia (ver solo esas), por usuario y dia siguiente
+- - -Agregar filtrado por actividad/materia (ver solo esas), por usuario y dia siguiente **[HECHO]**
 
-- - -Cambiar el nombre del filtro tarea por "nombre materia o actividad"
+- - -Cambiar el nombre del filtro tarea por "nombre materia o actividad" **[HECHO]**
 
-- - -Agregar el usuario que la realizo (Hecho)
+- - -Agregar el usuario que la realizo **[HECHO]**
 
 - - -Controla que no se cargue en días feriados ni domingos.
 
@@ -45,21 +45,21 @@ Agreguen los bugs que encuentren
 
 - - -Permitir el campo aulas vacio (Los usuarios deberan cargar aulas virtuales como bufferes para las reservas sin aulas asignadas. Ejemplo: se carga N aulas "Virtual N" para insertar las reservas sin aula asignada)
 
-- - -Automatizar el alta en un rango de fechas con una frecuencia de 1, 7 o 14 o por única vez.()
+- - -Automatizar el alta en un rango de fechas con una frecuencia de 1, 7 o 14 o por única vez.**[HECHO]**
 
-- - -Alertar en caso que haya otra reserva del mismo año y carrera, pero permitir la reserva de todas formas
+- - -Alertar en caso que haya otra reserva del mismo año y carrera, pero permitir la reserva de todas formas **[HECHO]**
 
-- - -Agregar color de carrera (Hecho)
+- - -Agregar color de carrera **[HECHO]**
 
 - Recursos
 
-- Carrera: agregar campos Universidad y Facultad.(Hecho)
+- Carrera: agregar campos Universidad y Facultad.**[HECHO]**
 
-- Materia: agregar campos Cuatrimestre (1, 2, anual)(Hecho) y Frecuencia (Semanal, Quincenal, Mensual)
+- Materia: agregar campos Cuatrimestre (1, 2, anual)**[HECHO]** y Frecuencia (Semanal, Quincenal, Mensual)
 
 - - -Listado: agregar filtro cuatrimestre y carrera (Hecho)
 
-- (muy opcional)Levantar los datos de la base de datos.
+- (muy opcional)Levantar los datos de la base de datos. **[NO]**
 
 - Docente: agregar correo electrónico, observaciones y teléfono.
 
