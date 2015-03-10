@@ -37,7 +37,7 @@ Agreguen los bugs que encuentren
 
 - - -Controla que no se cargue en días feriados ni domingos.
 
-- - -Cambiar encabezado de columna de fecha reserva por fecha
+- - -Cambiar encabezado de columna de fecha reserva por fecha **[HECHO]**
 
 - - -Ordenar el listado por fecha (Hecho) y horario de inicio 
 
@@ -61,9 +61,9 @@ Agreguen los bugs que encuentren
 
 - (muy opcional)Levantar los datos de la base de datos. **[NO]**
 
-- Docente: agregar correo electrónico, observaciones y teléfono.
+- Docente: agregar correo electrónico, observaciones y teléfono. **[HECHO]**
 
-- Actividad: agregar Disertantes (string para agregar los disertantes)
+- Actividad: agregar Disertantes (string para agregar los disertantes) **[HECHO]**
 
 
 **27/02**
