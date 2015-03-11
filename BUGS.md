@@ -1,6 +1,27 @@
 
 Agreguen los bugs que encuentren
 
+**10/03
+- Agregar recursos al listado de reservas
+
+- Color de cuando se puede cargar una reserva, pero avisa que hay reservas con el mismo año y carrera.
+
+- Agregar ambos al campo cuatrimestre de la entidad materia.
+
+- Sacar que los recursos fijos sean obligatorios.
+
+- La fecha de impresión debe salir abajo del listado en pdf.
+
+- Orden para el listado de reservas y la impresión: Carreras, materias, Horarios, Aulas, Observaciones o estado.
+
+- Sacar la fecha de reserva y ponerlo en el título con el filtro que se usa.
+
+- Sacar el aula y poner el estado si no es null.
+
+- Si el filtro es de hoy que no saque la columna fecha de reserva.
+
+- Cambiar fecha de reserva a fecha.
+
 **06/03 hasta el 09/03**
 
 - Se rompió show de reservas. **[Solucionado]**
