@@ -2,7 +2,8 @@
 Agreguen los bugs que encuentren
 
 **12/03**
-- Ordenar los listados[HECHO] sin testear
+- Ordenar los listados **[HECHO]** sin testear
+
 *Docentes Por apellido
 *materias  Por nombre
 *actividades Por nombre
