@@ -2,7 +2,7 @@
 Agreguen los bugs que encuentren
 
 **10/03**
-- Agregar recursos al listado de reservas
+- Agregar recursos al listado de reservas **[HECHO]**
 
 - Color de cuando se puede cargar una reserva, pero avisa que hay reservas con el mismo año y carrera.
 
