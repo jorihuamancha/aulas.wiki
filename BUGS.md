@@ -1,5 +1,17 @@
 
 Agreguen los bugs que encuentren
+**12/03**
+- Ordenar los listados[HECHO] sin testear
+*Docentes Por apellido
+*materias  Por nombre
+*actividades Por nombre
+*aulas Por piso y nombre
+*recursos Por nombre
+*feriados Por fecha No carga alertas
+*carreras Por nombre
+*usuarios Por nombre revisar Persona
+*movimientos Por fecha y hora
+*reservas Por fecha y hora
 
 **10/03**
 - Agregar recursos al listado de reservas **[HECHO]**
