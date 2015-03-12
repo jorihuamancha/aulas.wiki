@@ -14,7 +14,7 @@ Agreguen los bugs que encuentren
 
 - Orden para el listado de reservas y la impresión: Carreras, materias, Horarios, Aulas, Observaciones o estado. **[HECHO]**
 
-- Sacar la fecha de reserva y ponerlo en el título con el filtro que se usa.
+- Sacar la fecha de reserva y ponerlo en el título con el filtro que se usa. **[HECHO]**
 
 - Sacar el aula y poner el estado si no es null. **[HECHO]**
 
