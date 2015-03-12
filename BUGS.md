@@ -11,9 +11,9 @@ Agreguen los bugs que encuentren
 *recursos Por nombre
 *feriados Por fecha No carga alertas
 *carreras Por nombre
-*usuarios Por nombre revisar Persona
 *movimientos Por fecha y hora
 *reservas Por fecha y hora
+*usuarios Por nombre revisar Persona[No era necesario]
 
 **10/03**
 - Agregar recursos al listado de reservas **[HECHO]**
