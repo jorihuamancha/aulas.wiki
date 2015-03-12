@@ -10,17 +10,17 @@ Agreguen los bugs que encuentren
 
 - Sacar que los recursos fijos sean obligatorios.
 
-- La fecha de impresión debe salir abajo del listado en pdf.
+- La fecha de impresión debe salir abajo del listado en pdf. **[HECHO]**
 
-- Orden para el listado de reservas y la impresión: Carreras, materias, Horarios, Aulas, Observaciones o estado.
+- Orden para el listado de reservas y la impresión: Carreras, materias, Horarios, Aulas, Observaciones o estado. **[HECHO]**
 
 - Sacar la fecha de reserva y ponerlo en el título con el filtro que se usa.
 
-- Sacar el aula y poner el estado si no es null.
+- Sacar el aula y poner el estado si no es null. **[HECHO]**
 
-- Si el filtro es de hoy que no saque la columna fecha de reserva.
+- Si el filtro es de hoy que saque la columna fecha de reserva. **[HECHO]**
 
-- Cambiar fecha de reserva a fecha.
+- Cambiar fecha de reserva a fecha. **[HECHO]**
 
 **06/03 hasta el 09/03**
 
