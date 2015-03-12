@@ -6,7 +6,7 @@ Agreguen los bugs que encuentren
 
 - Color de cuando se puede cargar una reserva, pero avisa que hay reservas con el mismo año y carrera.
 
-- Agregar ambos al campo cuatrimestre de la entidad materia.
+- Agregar ambos al campo cuatrimestre de la entidad materia. **[HECHO]**
 
 - Sacar que los recursos fijos sean obligatorios.
 
