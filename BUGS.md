@@ -8,7 +8,7 @@ Agreguen los bugs que encuentren
 
 - Agregar ambos al campo cuatrimestre de la entidad materia. **[HECHO]**
 
-- Sacar que los recursos fijos sean obligatorios.
+- Sacar que los recursos fijos sean obligatorios.**[HECHO]**
 
 - La fecha de impresión debe salir abajo del listado en pdf. **[HECHO]**
 
