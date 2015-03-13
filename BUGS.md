@@ -1,5 +1,7 @@
 
 Agreguen los bugs que encuentren
+
+
 **13/03**
 - Cuando das de alta una materia, en "semestre" figura: primer semestre, segundo, anual y ambos... ambos = anual.
 Eso se deberia quitar??
