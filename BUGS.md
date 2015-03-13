@@ -9,6 +9,8 @@ Eso se deberia quitar??
 - Cuando vas a argar una nueva reserva, por ejemplo casa una semana y pones la hora desde y la hora hasta iguales salta la excepción como corresponde y recarga la pagina.
 El tema es que cuando recarga la pagina y la fecha hasta desaparece, pero el picker dice cada una semana, te obliga a cambiarlo a reserva unica y desp volver a ponerlo en cada una semana.
 
+- Se puede mejorar la vista de recursos moviles cuando se va a crear una nueva reserva. Por ejemplo si pones un recurso con nombre muy largo se ve feo..
+
 
 **12/03**
 - Ordenar los listados **[HECHO]** sin testear
